@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(149, 179, 234);
+    color:black;
+    font-family:'Arial', sans-serif;
+    margin:0;
+}
+.container{
+    border: 2px solid black;
+    width: 500px;
+    padding: 20px 20px 20px 20px;
+    margin: 20px 100px 20px 50px;
+    color:rgb(11, 0, 20);
+    border-radius: 50px;
+    box-shadow: 10px 10px 5px rgb(82, 69, 69);
+}
+body{
+    background-color: aqua;
+    margin: 0;
+    background:linear-gradient(to right,rgb(133, 133, 179),rgb(246, 253, 246));
+}
+.navigation{
+    background-color:lightgrey;
+    padding:20px;
+    margin: 0px;
+    font-style: normal;
+    font-family:'Courier New', Courier, monospace;
+    font-weight:bold;
+    text-decoration:none;
+    font-size: larger;
+}
+.navigation a{
+    padding: left 20px;
+    margin-right: 20px;
+    text-decoration:none;
+
+}
+.navigation input{
+    margin: left 20px;
+    margin-right: 400px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid black;
+}
